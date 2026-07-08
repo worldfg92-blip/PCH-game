@@ -1,0 +1,2 @@
+- [PHC Jackpot architecture](phc-jackpot-arch.md) — full-stack betting app; auth via Node.js crypto (no external packages), Drizzle ORM, orval codegen for API client/zod.
+- [PHC Jackpot security decisions](phc-jackpot-security.md) — timingSafeEqual for HMAC token sig, SESSION_SECRET required at startup, country block enforced at both register AND login.
